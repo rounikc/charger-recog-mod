@@ -42,4 +42,4 @@ Confusion Matrix:
 
 <img width="631" height="817" alt="image" src="https://github.com/user-attachments/assets/ff6eaeb7-e436-446e-b618-52b16af89b56" />
 
-## Unzip image_recog_model.rar file to continue using the ipynb(Jupyter source)file.
+## Unzip image_recog_model.rar file to continue using the ipynb(Jupyter source)file
